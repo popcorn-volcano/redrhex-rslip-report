@@ -1,11 +1,11 @@
-# RedRHex 半學期報告
+# R-SLIP 半學期成果報告
 
-六足機器人 RedRHex（大咪）的互動式 3D 簡報：R-SLIP 步態從模擬走到實機。
+RedRHex 六足機器人的 R-SLIP 步態研究，內容包含模擬訓練、實機能耗量測，以及模擬與實測差距的分析。以互動式 3D 簡報呈現。
 
-**看網站：https://popcorn-volcano.github.io/redrhex-rslip-report/**
+**網站：https://popcorn-volcano.github.io/redrhex-rslip-report/**
 
-- 空白鍵或 → 下一步，← 上一步，1–9 跳章節，F 全螢幕，T 路徑追蹤，L 畫質。手機請轉橫。
+- 空白鍵或 → 到下一頁，← 回上一頁，1–9 跳到各段，F 全螢幕，T 路徑追蹤，L 畫質。手機建議橫放。
 - 藍＝模擬，橘＝實測，灰＝對照。結構展開、架子、樹和部分外殼細節是示意。
-- 新步態的實測值來自同一次錄製裡的 6 步，不是 6 次獨立實驗。
+- 新步態的實測值是同一次錄製中的 6 步，不是 6 次獨立實驗。
 
 第三方軟體與字型授權見 [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)。
